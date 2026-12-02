@@ -1,0 +1,10 @@
+let studentName;  //valid
+let 1studentAge; //invalid
+let student_age; //invalid
+let student-age; //invalid
+let $price; //invalid
+let _total; //invalid
+let const; //invalid
+let myAddress; //valid
+let firstName; //valid
+let @Email; //invalid

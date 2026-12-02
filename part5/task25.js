@@ -1,0 +1,11 @@
+studentName
+studentAge
+studentEmail
+studentCity
+studentPhone,
+courseName,
+ courseFee,
+ batchYear,
+attendancePercentage,
+totalMarks,
+ registrationStatus;
